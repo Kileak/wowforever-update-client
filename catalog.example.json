@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 2,
+  "addons": [
+    {
+      "id": "my-combat-tracker",
+      "name": "My Combat Tracker",
+      "description": "Tracks custom raid cooldowns, interrupts, and encounter timers.",
+      "iconUrl": "https://cdn.wowforever.example/icons/my-combat-tracker.png",
+      "versions": {
+        "forever": {
+          "latestVersion": "1.2.0",
+          "folders": ["MyCombatTracker", "MyCombatTracker_Options"],
+          "downloadUrl": "https://cdn.wowforever.example/addons/my-combat-tracker-forever-1.2.0.zip"
+        },
+        "classic_era": {
+          "latestVersion": "1.2.0",
+          "folders": ["MyCombatTracker", "MyCombatTracker_Options"],
+          "downloadUrl": "https://cdn.wowforever.example/addons/my-combat-tracker-era-1.2.0.zip"
+        },
+        "anniversary": {
+          "latestVersion": "1.2.0",
+          "folders": ["MyCombatTracker", "MyCombatTracker_Options"],
+          "downloadUrl": "https://cdn.wowforever.example/addons/my-combat-tracker-tbc-1.2.0.zip"
+        },
+        "classic": {
+          "latestVersion": "1.2.1",
+          "folders": ["MyCombatTracker", "MyCombatTracker_Options"],
+          "downloadUrl": "https://cdn.wowforever.example/addons/my-combat-tracker-classic-1.2.1.zip"
+        }
+      }
+    },
+    {
+      "id": "classic-quest-helper",
+      "name": "Classic Quest Helper",
+      "description": "Improved quest tracking, objective tooltips, and interactive map markers.",
+      "iconUrl": "https://cdn.wowforever.example/icons/classic-quest-helper.png",
+      "versions": {
+        "forever": {
+          "latestVersion": "2.1.0",
+          "folders": ["ClassicQuestHelper"],
+          "downloadUrl": "https://cdn.wowforever.example/addons/classic-quest-helper-forever-2.1.0.zip"
+        },
+        "classic_era": {
+          "latestVersion": "2.1.0",
+          "folders": ["ClassicQuestHelper"],
+          "downloadUrl": "https://cdn.wowforever.example/addons/classic-quest-helper-era-2.1.0.zip"
+        },
+        "anniversary": {
+          "latestVersion": "2.1.0",
+          "folders": ["ClassicQuestHelper"],
+          "downloadUrl": "https://cdn.wowforever.example/addons/classic-quest-helper-tbc-2.1.0.zip"
+        },
+        "retail": {
+          "latestVersion": "2.4.0",
+          "folders": ["ClassicQuestHelper"],
+          "downloadUrl": "https://cdn.wowforever.example/addons/classic-quest-helper-retail-2.4.0.zip"
+        }
+      }
+    },
+    {
+      "id": "raid-frames-extended",
+      "name": "Raid Frames Extended",
+      "description": "Fully customizable unit frames, debuff filters, and heal prediction for raiding.",
+      "iconUrl": "https://cdn.wowforever.example/icons/raid-frames-extended.png",
+      "versions": {
+        "forever": {
+          "latestVersion": "2.0.0",
+          "folders": ["RaidFramesExtended"],
+          "downloadUrl": "https://cdn.wowforever.example/addons/raid-frames-extended-forever-2.0.0.zip"
+        },
+        "classic_era": {
+          "latestVersion": "2.0.0",
+          "folders": ["RaidFramesExtended"],
+          "downloadUrl": "https://cdn.wowforever.example/addons/raid-frames-extended-era-2.0.0.zip"
+        },
+        "anniversary": {
+          "latestVersion": "2.0.0",
+          "folders": ["RaidFramesExtended"],
+          "downloadUrl": "https://cdn.wowforever.example/addons/raid-frames-extended-tbc-2.0.0.zip"
+        },
+        "retail": {
+          "latestVersion": "3.1.4",
+          "folders": ["RaidFramesExtended"],
+          "downloadUrl": "https://cdn.wowforever.example/addons/raid-frames-extended-retail-3.1.4.zip"
+        }
+      }
+    }
+  ]
+}
